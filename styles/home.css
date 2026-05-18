@@ -418,34 +418,3 @@
     font-size: 0.92rem;
   }
 }
-
-/* ─────────────────────────────────────────────
-   LARGE TEXT SECTION
-───────────────────────────────────────────── */
-.large-text-section {
-  padding: var(--section-py) var(--section-px);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: var(--gap-sm);
-  text-align: center;
-}
-
-.large-text-section h2 {
-  font-size: 2rem;
-  color: var(--text-dark);
-  max-width: 700px;
-  line-height: 1.25;
-  text-align: center;
-}
-
-.large-text-section p {
-  text-align: center;
-}
-
-@media (min-width: 769px) {
-  .large-text-section h2 {
-    font-size: 2.8rem;
-  }
-}
