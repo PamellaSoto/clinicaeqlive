@@ -1,0 +1,451 @@
+@import url(./global.css);
+@import url(./styles.css);
+
+.hero-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-lg);
+  justify-content: center;
+}
+.hero-section--content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+  align-items: center;
+  text-align: center;
+}
+.hero-section--content .heading-xl { text-align: center; }
+.hero-section--content p { text-align: center; }
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-sm);
+}
+.hero-list--wrapper { display: none; }
+@media (min-width: 481px) {
+  .hero-list--wrapper {
+    display: block;
+    margin-left: var(--gap-md);
+  }
+  .hero-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+@media (min-width: 769px) {
+  .hero-section {
+    grid-template-columns: 50% 45%;
+    align-items: center;
+    gap: var(--gap-2xl);
+  }
+
+  .hero-section--content {
+    max-width: 600px;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .hero-section--content .heading-xl,
+  .hero-section--content p {
+    text-align: left;
+  }
+
+  .hero-actions {
+    justify-content: flex-start;
+    gap: var(--gap-md);
+  }
+}
+/* services section */
+.services-section {
+  background-color: var(--color-gray-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-xl);
+}
+
+.services-section .section-header {
+  align-items: center;
+  text-align: center;
+}
+/* ─────────────────────────────────────────────
+   CARE SECTION (carrossel)
+   two-cols desktop: texto esq. + carrossel dir.
+───────────────────────────────────────────── */
+.care-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-xl);
+  overflow: hidden; /* contém o vazamento horizontal do carousel */
+}
+
+.care-section .section-header {
+  align-items: center;
+  text-align: center;
+}
+
+.care-section .section-header h2,
+.care-section .section-header p {
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .care-section {
+    grid-template-columns: 500px 1fr;
+    align-items: start;
+    overflow: visible; /* no desktop o layout é 2 colunas, não precisa cortar */
+  }
+
+  .care-section .section-header {
+    align-items: flex-start;
+    text-align: left;
+    width: 500px;
+    min-width: 0;
+  }
+
+  .care-section .section-header h2,
+  .care-section .section-header p {
+    text-align: left;
+  }
+}
+
+/* wrapper que isola o overflow do carousel no desktop */
+.carousel-col {
+  min-width: 0;
+  overflow: hidden;
+}
+/* ─────────────────────────────────────────────
+   DATA SECTION
+   two-cols desktop: texto esq. + stats dir.
+───────────────────────────────────────────── */
+.data-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-lg);
+}
+
+/* Mobile: centralizado */
+.data-section .section-header {
+  align-items: center;
+  text-align: center;
+}
+
+/* Esconde parágrafos extras no mobile */
+.data-section .section-header p:nth-child(2),
+.data-section .section-header p:nth-child(3) {
+  display: none;
+}
+
+@media (min-width: 481px) {
+  .data-section .section-header p:nth-child(2),
+  .data-section .section-header p:nth-child(3) {
+    display: block;
+  }
+}
+
+@media (min-width: 769px) {
+  .data-section {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap-2xl);
+  }
+
+  /* two-cols → primeira coluna left */
+  .data-section .section-header {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .data-section .section-header h2,
+  .data-section .section-header p {
+    text-align: left;
+  }
+}
+
+.data-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+.data-cards > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-sm);
+}
+
+.data-cards h3 {
+  text-align: center;
+}
+
+.data-cards p {
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .data-cards h3 {
+    font-size: 2.2rem !important;
+  }
+
+  .data-cards p {
+    max-width: 310px;
+  }
+}
+
+.data-cards p em {
+  font-size: 0.7rem;
+}
+
+@media (min-width: 769px) {
+  .data-cards > div {
+    align-items: flex-start;
+  }
+
+  .data-cards h3,
+  .data-cards p {
+    text-align: left;
+  }
+}
+
+.benefits-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-md);
+}
+
+.benefits-section .section-header {
+  align-items: center;
+  text-align: center;
+}
+
+
+.reviews-section {
+  background-color: var(--color-gray-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-xl);
+}
+
+.reviews-section .section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.reviews-section h2,
+.reviews-section > div > p {
+  text-align: center;
+}
+
+.reviews-section > div > p {
+  font-size: 0.95rem;
+}
+
+/* ─────────────────────────────────────────────
+   MINI CTA SECTION
+   two-cols: título esq. + texto + botão dir.
+───────────────────────────────────────────── */
+.mini-cta-section {
+  background-color: var(--color-white);
+  padding: var(--section-py) var(--section-px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-lg);
+  align-items: center;
+}
+
+/* Mobile: centralizado */
+.mini-cta-section h2 {
+  text-align: center;
+}
+
+.mini-cta-section > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-md);
+}
+
+.mini-cta-section p {
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .mini-cta-section {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap-2xl);
+  }
+
+  /* Desktop: two-cols → left */
+  .mini-cta-section h2 {
+    text-align: left;
+  }
+
+  .mini-cta-section > div {
+    align-items: flex-start;
+  }
+
+  .mini-cta-section p {
+    text-align: left;
+  }
+}
+
+.health-points-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-xl);
+  align-items: center;
+}
+
+.health-points-section .section-header {
+  align-items: center;
+  text-align: center;
+}
+
+.health-points-section .service-card {
+  gap: var(--gap-sm);
+  padding: 28px;
+}
+
+.health-points-section .service-card img {
+  max-width: 42px;
+  width: 42px;
+}
+
+.health-points-section .service-card h3 {
+  text-align: left;
+}
+
+.health-points-section .service-card p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* ─────────────────────────────────────────────
+   TABLE SECTION
+───────────────────────────────────────────── */
+.table-section {
+  background-color: var(--color-white);
+  padding: var(--section-py) var(--section-px);
+}
+
+.table-section .section-header {
+  margin-bottom: var(--gap-xl);
+  text-align: center;
+  align-items: center;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--body);
+  font-size: 0.88rem;
+}
+
+.comparison-table th {
+  padding: 14px 20px;
+  font-weight: 600;
+  text-align: left;
+  font-size: 0.82rem;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--color-green-light);
+  color: var(--text-dark);
+}
+
+.comparison-table th:nth-child(2) {
+  background-color: var(--color-green);
+  color: var(--color-white);
+  border-radius: 8px 8px 0 0;
+  text-align: center;
+}
+
+.comparison-table th:nth-child(3) {
+  text-align: center;
+  opacity: 0.6;
+}
+
+.comparison-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-green-light);
+  color: var(--text-dark);
+  vertical-align: middle;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.comparison-table td:nth-child(2) {
+  background-color: #f0f0e8;
+  text-align: center;
+  font-weight: 600;
+  color: var(--color-green-dark);
+  font-size: 1rem;
+}
+
+.comparison-table td:nth-child(3) {
+  text-align: center;
+  opacity: 0.6;
+  font-size: 0.85rem;
+}
+
+.comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 560px) {
+  .comparison-table th:nth-child(3),
+  .comparison-table td:nth-child(3) {
+    display: none;
+  }
+
+  .comparison-table th:first-child { width: 50%; }
+  .comparison-table th:nth-child(2) { width: 50%; }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: 12px;
+  }
+}
+@media (min-width: 769px) {
+  .comparison-table {
+    font-size: 0.92rem;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   LARGE TEXT SECTION
+───────────────────────────────────────────── */
+.large-text-section {
+  padding: var(--section-py) var(--section-px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-sm);
+  text-align: center;
+}
+
+.large-text-section h2 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  max-width: 700px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.large-text-section p {
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .large-text-section h2 {
+    font-size: 2.8rem;
+  }
+}

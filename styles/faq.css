@@ -1,0 +1,10 @@
+@import url(./global.css);
+@import url(./styles.css);
+
+@media (min-width: 769px) {
+    .faq-section h1 {
+        text-align: left;
+        position: sticky;
+        top: 120px;
+    }
+}

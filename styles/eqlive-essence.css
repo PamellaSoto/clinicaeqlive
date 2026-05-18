@@ -1,0 +1,681 @@
+@import url(./global.css);
+@import url(./styles.css);
+@import url(./global.css);
+@import url(./styles.css);
+/* =============================================
+   EQLIVE ESSENCE — Page Styles
+   Lógica: global.css → styles.css → eqlive-essence.css
+   ============================================= */
+
+
+/* ───────────────────────────────────────────
+   HERO SECTION
+   Layout: texto à esquerda, imagem à direita
+─────────────────────────────────────────── */
+.hero-section {
+  background-color: var(--color-gray-light);
+  padding: 64px 5vw 0;
+  overflow: hidden;
+  align-items: end;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding-bottom: 64px;
+}
+
+.hero-label {
+  color: var(--color-green);
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  text-align: left;
+  font-size: 2.4rem;
+  color: var(--text-dark);
+  max-width: 480px;
+  line-height: 1.25;
+}
+
+.hero-content h1 em {
+  font-style: italic;
+  color: var(--color-green);
+  opacity: 0.85;
+}
+
+.hero-content .text {
+  color: var(--text-dark);
+  max-width: 420px;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.hero-question strong {
+  font-size: 1.05rem;
+  font-family: var(--heading);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-dark);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  max-height: 580px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 4px 4px 0 0;
+  align-self: end;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 48px 5vw 0;
+  }
+  .hero-content h1 {
+    font-size: 1.9rem;
+  }
+  .hero-image {
+    max-height: 320px;
+    border-radius: 4px;
+  }
+}
+
+
+/* ───────────────────────────────────────────
+   IDENTIFICAÇÃO SECTION
+   Layout: lista à esquerda | card verde à direita
+─────────────────────────────────────────── */
+.identificacao-section {
+  background-color: var(--color-white);
+  padding: 0;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  align-items: stretch;
+  min-height: 480px;
+}
+
+.identificacao-content {
+  padding: 64px 5vw 64px 8vw;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  justify-content: center;
+}
+
+.identificacao-content h2 {
+  text-align: left;
+  color: var(--text-dark);
+  font-size: 2rem;
+  max-width: 340px;
+}
+
+.list-divider {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.list-divider li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-green-light);
+  color: var(--text-dark);
+  font-family: var(--body);
+  font-size: 0.92rem;
+  font-weight: 400;
+  transition: all 0.2s ease;
+}
+
+.list-divider li:first-child {
+  border-top: 1px solid var(--color-green-light);
+}
+
+/* Destaque no primeiro item */
+.identificacao-content .list-divider li:first-child {
+  font-weight: 600;
+  color: var(--color-green-dark);
+  font-style: italic;
+}
+
+.list-divider li:hover {
+  color: var(--color-green-dark);
+  padding-left: 8px;
+  cursor: default;
+}
+
+/* Card verde à direita */
+.identificacao-visual {
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.identificacao-image {
+  width: 100%;
+  max-width: 280px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 999px 999px 0 0;
+  margin: 0 auto;
+}
+
+.identificacao-visual p.italic {
+  color: var(--color-white);
+  font-size: 0.88rem;
+  opacity: 0.9;
+}
+
+.identificacao-visual .link {
+  color: var(--color-white);
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .identificacao-section {
+    grid-template-columns: 1fr;
+  }
+  .identificacao-content {
+    padding: 48px 5vw;
+  }
+  .identificacao-content h2 {
+    font-size: 1.6rem;
+  }
+  .identificacao-visual {
+    padding: 48px 5vw;
+    min-height: 400px;
+  }
+}
+
+
+/* ───────────────────────────────────────────
+   TICKER / MARQUEE
+─────────────────────────────────────────── */
+.ticker-section {
+  background-color: var(--color-green);
+  overflow: hidden;
+  padding: 18px 0;
+  white-space: nowrap;
+}
+
+.ticker-track {
+  display: inline-flex;
+  gap: 40px;
+  animation: ticker-scroll 28s linear infinite;
+}
+
+.ticker-track span {
+  font-family: var(--body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-white);
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.ticker-dot {
+  opacity: 0.4;
+}
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+
+/* ───────────────────────────────────────────
+   AUTORIDADE / QUEBRA DE CRENÇA
+   Layout: imagem arredondada à esq. | texto à dir.
+─────────────────────────────────────────── */
+.autoridade-section {
+  background-color: var(--color-gray-light);
+  padding: 80px 8vw;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.autoridade-section > img {
+  width: 100%;
+  max-width: 420px;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 999px 999px 0 0;
+  justify-self: center;
+}
+
+.autoridade-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.autoridade-content h2 {
+  text-align: left;
+  font-size: 2.2rem;
+  color: var(--text-dark);
+  line-height: 1.2;
+}
+
+.autoridade-content .text {
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* Bloco de ritmo poético */
+.ritmo-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 24px;
+  border-left: 3px solid var(--color-green-soft);
+  background-color: var(--color-green-pale);
+  border-radius: 0 8px 8px 0;
+}
+
+.ritmo-texto p {
+  font-family: var(--heading);
+  font-weight: 300;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .autoridade-section {
+    grid-template-columns: 1fr;
+    padding: 48px 5vw;
+    gap: 40px;
+  }
+  .autoridade-section > img {
+    max-height: 320px;
+    height: 320px;
+  }
+  .autoridade-content h2 {
+    font-size: 1.7rem;
+  }
+}
+
+
+/* ───────────────────────────────────────────
+   GARANTIAS / NOVA CONSCIÊNCIA
+   Layout: lista com ícones à esq. | imagem circular à dir.
+─────────────────────────────────────────── */
+.garantias-section {
+  background-color: var(--color-white);
+  padding: 80px 8vw;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.garantias-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.garantias-content h2 {
+  text-align: left;
+  font-size: 2.2rem;
+  color: var(--text-dark);
+}
+
+.garantias-content ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.garantias-content ul li {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--color-green-light);
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.garantias-content ul li:first-child {
+  border-top: 1px solid var(--color-green-light);
+}
+
+.garantias-content ul li::before {
+  content: "○";
+  color: var(--color-green);
+  font-size: 1rem;
+  margin-top: 2px;
+}
+
+.garantias-content ul li h3 {
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.garantias-content ul li p {
+  font-size: 0.88rem;
+  color: var(--text-dark);
+  opacity: 0.75;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.garantias-fechamento {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.garantias-section > img {
+  width: 100%;
+  max-width: 420px;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 50%;
+  justify-self: center;
+}
+
+@media (max-width: 768px) {
+  .garantias-section {
+    grid-template-columns: 1fr;
+    padding: 48px 5vw;
+    gap: 40px;
+  }
+  .garantias-content h2 {
+    font-size: 1.7rem;
+  }
+  .garantias-section > img {
+    max-height: 320px;
+    height: 320px;
+  }
+}
+
+
+/* ───────────────────────────────────────────
+   PROGRAMA — APRESENTAÇÃO
+─────────────────────────────────────────── */
+.programa-section {
+  background-color: var(--color-gray-light);
+  padding: 80px 8vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.programa-card {
+  background-color: var(--color-white);
+  border-radius: 20px;
+  padding: 56px 48px;
+  max-width: 860px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+  box-shadow: 0 4px 40px rgba(102, 102, 52, 0.08);
+}
+
+.programa-label {
+  color: var(--color-green);
+  letter-spacing: 2px;
+}
+
+.programa-card h2 {
+  max-width: 520px;
+}
+
+.programa-desc {
+  max-width: 580px;
+  line-height: 1.8;
+}
+
+/* Os três pilares: entender · ajustar · sustentar */
+.programa-pilares {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  width: 100%;
+  border: 1px solid var(--color-green-light);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.pilar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.pilar-num {
+  font-family: var(--heading);
+  font-size: 2rem;
+  font-weight: 300;
+  color: var(--color-green);
+  opacity: 0.4;
+  line-height: 1;
+}
+
+.pilar strong {
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+}
+
+.pilar p {
+  font-size: 0.82rem;
+  opacity: 0.7;
+  line-height: 1.5;
+}
+
+.pilar-divider {
+  width: 1px;
+  background-color: var(--color-green-light);
+  align-self: stretch;
+}
+
+@media (max-width: 640px) {
+  .programa-card {
+    padding: 40px 24px;
+  }
+  .programa-pilares {
+    flex-direction: column;
+  }
+  .pilar-divider {
+    width: 100%;
+    height: 1px;
+  }
+}
+
+
+/* ───────────────────────────────────────────
+   COMO FUNCIONA — 5 ETAPAS
+─────────────────────────────────────────── */
+.como-funciona-section {
+  background-color: var(--color-white);
+  gap: var(--gap-xl);
+}
+
+.etapas-grid {
+  display: grid;
+  gap: var(--gap-md);
+  width: 100%;
+}
+
+@media (min-width: 769px) {
+  .etapas-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--gap-sm);
+  }
+}
+
+.etapa-card {
+  background-color: var(--color-gray-light);
+  border-radius: 14px;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+}
+
+.etapa-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-green);
+  color: var(--color-white);
+  font-family: var(--body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.etapa-card .heading-md {
+  font-size: 1.1rem;
+}
+
+.etapa-card .text {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  line-height: 1.6;
+}
+
+.como-funciona-fechamento {
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+
+/* ───────────────────────────────────────────
+   DIFERENCIAIS — GRID 2×3
+─────────────────────────────────────────── */
+.diferenciais-section {
+  background-color: var(--color-gray-light);
+  gap: var(--gap-xl);
+}
+
+.diferenciais-grid {
+  display: grid;
+  gap: var(--gap-md);
+  width: 100%;
+}
+
+@media (min-width: 769px) {
+  .diferenciais-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 480px) and (max-width: 768px) {
+  .diferenciais-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.diferencial-card {
+  background-color: var(--color-white);
+  border-radius: 14px;
+  padding: var(--gap-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-sm);
+  text-align: center;
+}
+
+.diferencial-card img {
+  max-width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.diferencial-card .heading-md {
+  font-size: 1.2rem;
+}
+
+.diferencial-card .text {
+  font-size: 0.88rem;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+
+/* ───────────────────────────────────────────
+   PARA QUEM FAZ SENTIDO
+─────────────────────────────────────────── */
+.para-quem-section {
+  background-color: var(--color-white);
+}
+
+.para-quem-lista {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--gap-lg);
+}
+
+.para-quem-lista .list-divider li {
+  font-size: 0.95rem;
+}
+
+.para-quem-lista .list-divider li::before {
+  content: "→ ";
+  color: var(--color-green);
+  font-weight: 600;
+}
+
+@media (min-width: 769px) {
+  .para-quem-section .section-header {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .para-quem-section .section-header h2,
+  .para-quem-section .section-header p {
+    text-align: left;
+  }
+}
+
+
+/* ───────────────────────────────────────────
+   ESCASSEZ
+─────────────────────────────────────────── */
+.escassez-section {
+  background-color: var(--color-green-pale);
+  gap: var(--gap-md);
+}
+
+.escassez-texto {
+  font-size: 1.1rem;
+  text-align: center;
+  max-width: 540px;
+  line-height: 1.7;
+}

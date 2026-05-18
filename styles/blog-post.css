@@ -1,0 +1,189 @@
+@import url(./global.css);
+@import url(./styles.css);
+
+/* ─────────────────────────────────────────────
+   blog-post.css
+   Estilos exclusivos da página de post do blog.
+   Depende de: global.css + styles.css
+───────────────────────────────────────────── */
+
+/* ── BARRA DE PROGRESSO ── */
+.reading-progress {
+  position: fixed;
+  top: 68px; /* altura do header */
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background-color: var(--color-green);
+  z-index: 999;
+  transition: width 0.1s linear;
+}
+
+/* ── HEADER DO POST ── */
+.post-header {
+  gap: var(--gap-md);
+  margin: 0 auto;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.post-meta--divider {
+  color: var(--color-green-soft);
+  font-size: 0.8rem;
+}
+
+.post-meta--category {
+  color: var(--color-green-dark);
+  text-decoration: none;
+}
+
+.post-meta--category:hover {
+  opacity: 0.6;
+}
+
+.post-meta--read {
+  color: var(--text-muted);
+}
+
+.post-header h1 {
+  text-align: center;
+  max-width: 900px;
+}
+
+.post-lead {
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 800px;
+  color: var(--text-dark);
+  opacity: 0.85;
+}
+
+/* ── CAPA DO POST ── */
+.post-cover {
+  width: 100%;
+  max-height: 480px;
+  overflow: hidden;
+}
+
+.post-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 769px) {
+  .post-cover {
+    max-height: 520px;
+  }
+}
+
+/* ── CORPO DO POST ── */
+.post-body {
+  background-color: var(--color-white);
+}
+
+.post-content {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+/* Tipografia do conteúdo editorial */
+.post-content h2 {
+  font-size: 1.6rem;
+  text-align: left;
+  margin-top: var(--gap-lg);
+  color: var(--text-dark);
+}
+
+.post-content p {
+  font-size: 0.97rem;
+  line-height: 1.85;
+  text-align: left;
+  color: var(--text-dark);
+}
+
+.post-content ul {
+  padding-left: var(--gap-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-xs);
+}
+
+.post-content ul li {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+.post-content ul li::marker {
+  color: var(--color-green-soft);
+}
+
+@media (min-width: 769px) {
+  .post-content h2 { font-size: 1.8rem; }
+  .post-content p  { font-size: 1rem; }
+}
+
+/* ── CTA INLINE ── */
+.post-cta-inline {
+  border-radius: 12px;
+  padding: var(--gap-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-md);
+  text-align: center;
+  margin: var(--gap-lg) 0;
+}
+
+.post-cta-inline p {
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+  max-width: 480px;
+}
+
+/* ── CTA FINAL ── */
+.post-cta-final {
+  gap: var(--gap-md);
+  text-align: center;
+}
+
+.post-cta-final h2 {
+  max-width: 600px;
+}
+
+.post-cta-final p {
+  max-width: 560px;
+  text-align: center;
+}
+
+.post-cta-final .depoiment-stars img {
+  filter: brightness(0) saturate(100%) invert(23%) sepia(82%) saturate(288%)
+    hue-rotate(22deg) brightness(94%) contrast(87%);
+}
+
+.post-cta-final .cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+  align-items: center;
+}
+
+@media (min-width: 481px) {
+  .post-cta-final .cta-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}

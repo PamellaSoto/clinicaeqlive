@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta -->
+  <title>Inicie seu Acompanhamento | Clínica Eqlive</title>
+  <meta name="description" content="Responda algumas perguntas e nossa equipe entrará em contato para estruturar o melhor caminho de cuidado para você." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://clinicaeqlive.com.br/formulario/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Eqlive" />
+  <meta property="og:url" content="https://clinicaeqlive.com.br/formulario/" />
+  <meta property="og:title" content="Inicie seu Acompanhamento | Clínica Eqlive" />
+  <meta property="og:description" content="Responda algumas perguntas e nossa equipe entrará em contato para estruturar o melhor caminho de cuidado para você." />
+  <meta property="og:image" content="https://clinicaeqlive.com.br/images/clinica_eqlive_meta.webp" />
+  <meta property="og:image:alt" content="Clínica Eqlive — Saúde Metabólica, Hormonal e Emocional" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inicie seu Acompanhamento | Clínica Eqlive" />
+  <meta name="twitter:description" content="Responda algumas perguntas e nossa equipe entrará em contato para estruturar o melhor caminho de cuidado para você." />
+  <meta name="twitter:image" content="https://clinicaeqlive.com.br/images/clinica_eqlive_meta.webp" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NL3EBQEZ7Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NL3EBQEZ7Z');
+  </script>
+
+
+  <link rel="stylesheet" href="./styles/formulario.css" />
+</head>
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+
+  <main>
+    <div id="eqlive-form">
+
+      <!-- HEADER -->
+      <header class="form-header">
+        <div class="form-header-top">
+          <a href="/" target="_blank">
+            <img class="brand" src="./public/clinica_mulher_eqlive_itaborai_logo_verde.webp" alt="Clínica Eqlive" />
+          </a>
+          <span class="step-counter" id="stepCounter">1 de 8</span>
+        </div>
+        <div class="progress-bar" id="progressBar">
+          <div class="progress-seg active" data-seg="0"></div>
+          <div class="progress-seg" data-seg="1"></div>
+          <div class="progress-seg" data-seg="2"></div>
+          <div class="progress-seg" data-seg="3"></div>
+          <div class="progress-seg" data-seg="4"></div>
+          <div class="progress-seg" data-seg="5"></div>
+          <div class="progress-seg" data-seg="6"></div>
+          <div class="progress-seg" data-seg="7"></div>
+        </div>
+      </header>
+
+      <!-- BODY -->
+      <div class="form-body">
+        <div class="form-inner">
+
+          <!-- ═══ STEP 1: Objetivo principal (radio) ═══ -->
+          <div class="step active" id="step-0">
+            <div class="step-question">
+              <h2>O que você mais deseja alcançar agora?</h2>
+              <p>Escolha a opção que melhor representa seu objetivo principal.</p>
+            </div>
+            <div class="options-list" id="opts-0">
+              <button class="option-card" data-group="0" data-value="Emagrecer de forma saudável e definitiva">
+                <span class="option-label">Emagrecer de forma saudável e definitiva</span>
+              </button>
+              <button class="option-card" data-group="0" data-value="Entender a causa dos meus sintomas e recuperar minha energia">
+                <span class="option-label">Entender a causa dos meus sintomas e recuperar minha energia</span>
+              </button>
+              <button class="option-card" data-group="0" data-value="Controlar uma condição crônica que já tenho">
+                <span class="option-label">Controlar uma condição crônica que já tenho (ex.: diabetes, hipertensão)</span>
+              </button>
+              <button class="option-card" data-group="0" data-value="Me preparar para a menopausa ou lidar melhor com ela">
+                <span class="option-label">Me preparar para a menopausa ou lidar melhor com ela</span>
+              </button>
+              <button class="option-card" data-group="0" data-value="Sinto que estou bem, mas quero envelhecer com qualidade">
+                <span class="option-label">Sinto que estou bem, mas quero envelhecer com qualidade</span>
+              </button>
+            </div>
+            <p class="error-msg" id="err-0">Por favor, selecione uma opção antes de continuar.</p>
+          </div>
+
+          <!-- ═══ STEP 2: Situação atual (radio) ═══ -->
+          <div class="step" id="step-1">
+            <div class="step-question">
+              <h2>Como você descreveria sua jornada até agora?</h2>
+              <p>Escolha a que mais se aproxima da sua vivência.</p>
+            </div>
+            <div class="options-list" id="opts-1">
+              <button class="option-card" data-group="1" data-value="Estou exausta de tentar dietas e voltar a engordar (efeito sanfona)">
+                <span class="option-label">Estou exausta de tentar dietas e voltar a engordar (efeito sanfona)</span>
+              </button>
+              <button class="option-card" data-group="1" data-value="Já tentei de tudo para emagrecer, mas nunca alcanço resultados duradouros">
+                <span class="option-label">Já tentei de tudo para emagrecer, mas nunca alcanço resultados duradouros</span>
+              </button>
+              <button class="option-card" data-group="1" data-value="Tenho sintomas como cansaço, insônia, ansiedade e não sei de onde vêm">
+                <span class="option-label">Tenho sintomas como cansaço, insônia, ansiedade e não sei de onde vêm</span>
+              </button>
+              <button class="option-card" data-group="1" data-value="Estou vivendo a menopausa/perimenopausa e ela tem afetado meu peso, sono e humor">
+                <span class="option-label">Estou vivendo a menopausa/perimenopausa e ela tem afetado meu peso, sono e humor</span>
+              </button>
+              <button class="option-card" data-group="1" data-value="Não estou passando por nada específico, mas busco prevenção e bem-estar">
+                <span class="option-label">Não estou passando por nada específico, mas busco prevenção e bem-estar</span>
+              </button>
+            </div>
+            <p class="error-msg" id="err-1">Por favor, selecione uma opção antes de continuar.</p>
+          </div>
+
+          <!-- ═══ STEP 3: Áreas de interesse (checkbox) ═══ -->
+          <div class="step" id="step-2">
+            <div class="step-question">
+              <h2>Quais áreas você mais quer cuidar?</h2>
+              <p>Escolha até três opções.</p>
+            </div>
+            <div class="options-list" id="opts-2">
+              <button class="option-card" data-group="2" data-value="Perda de peso e metabolismo" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Perda de peso e metabolismo</span>
+              </button>
+              <button class="option-card" data-group="2" data-value="Menopausa/hormônios e saúde feminina" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Menopausa/hormônios e saúde feminina</span>
+              </button>
+              <button class="option-card" data-group="2" data-value="Tratar compulsão alimentar/tentativas frustradas" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Tratar compulsão alimentar/tentativas frustradas</span>
+              </button>
+              <button class="option-card" data-group="2" data-value="Ganho de energia e melhora do sono" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Ganho de energia e melhora do sono</span>
+              </button>
+              <button class="option-card" data-group="2" data-value="Saúde emocional e redução do estresse" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Saúde emocional e redução do estresse</span>
+              </button>
+              <button class="option-card" data-group="2" data-value="Controle de inflamação/dor crônica" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Controle de inflamação/dor crônica</span>
+              </button>
+              <button class="option-card" data-group="2" data-value="Longevidade e prevenção de doenças" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Longevidade e prevenção de doenças</span>
+              </button>
+            </div>
+            <p class="error-msg" id="err-2">Por favor, selecione ao menos uma opção.</p>
+          </div>
+
+          <!-- ═══ STEP 4: Histórico (radio) ═══ -->
+          <div class="step" id="step-3">
+            <div class="step-question">
+              <h2>Nos últimos 6 meses você…</h2>
+              <p>Selecione a opção que mais se aplica à sua situação.</p>
+            </div>
+            <div class="options-list" id="opts-3">
+              <button class="option-card" data-group="3" data-value="Fez exames laboratoriais e eles não explicam o que sinto">
+                <span class="option-label">Fez exames laboratoriais e eles não explicam o que sinto</span>
+              </button>
+              <button class="option-card" data-group="3" data-value="Tentou dietas ou programas de emagrecimento sem sucesso">
+                <span class="option-label">Tentou dietas ou programas de emagrecimento sem sucesso</span>
+              </button>
+              <button class="option-card" data-group="3" data-value="Procurou ajuda médica sem grandes resultados">
+                <span class="option-label">Procurou ajuda médica sem grandes resultados</span>
+              </button>
+              <button class="option-card" data-group="3" data-value="Ainda não buscou ajuda ou não fez nenhum exame">
+                <span class="option-label">Ainda não buscou ajuda ou não fez nenhum exame</span>
+              </button>
+              <button class="option-card" data-group="3" data-value="Prefiro não dizer">
+                <span class="option-label">Prefiro não dizer</span>
+              </button>
+            </div>
+            <p class="error-msg" id="err-3">Por favor, selecione uma opção antes de continuar.</p>
+          </div>
+
+          <!-- ═══ STEP 5: Impacto / Range ═══ -->
+          <div class="step" id="step-4">
+            <div class="step-question">
+              <h2>Como esses desafios impactam sua vida e autoestima?</h2>
+              <p>Deslize para indicar de 1 a 10.</p>
+            </div>
+            <div class="range-wrap">
+              <div class="range-value" id="rangeDisplay">5</div>
+              <div class="range-track">
+                <input type="range" id="impactRange" min="1" max="10" value="5" oninput="updateRange(this.value)">
+              </div>
+              <div class="range-labels">
+                <span class="p-small">Me incomoda pouco</span>
+                <span class="p-small">Me sinto esgotada</span>
+              </div>
+              <div class="range-description">
+                <p class="p-small" id="rangeDesc" style="color:var(--h-mid);margin-top:16px;padding:14px 18px;background:var(--accent-light);border-radius:var(--radius-sm);border-left:3px solid var(--accent)"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ═══ STEP 6: Frustrações (checkbox) ═══ -->
+          <div class="step" id="step-5">
+            <div class="step-question">
+              <h2>O que mais te frustra ou preocupa quando busca ajuda?</h2>
+              <p>Marque quantas quiser.</p>
+            </div>
+            <div class="options-list" id="opts-5">
+              <button class="option-card" data-group="5" data-value="Já tentei várias dietas/programas e nunca tive resultado duradouro" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Já tentei várias dietas/programas e nunca tive resultado duradouro</span>
+              </button>
+              <button class="option-card" data-group="5" data-value="Vivo o efeito sanfona e isso me desanima demais" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Vivo o efeito sanfona e isso me desanima demais</span>
+              </button>
+              <button class="option-card" data-group="5" data-value="Meus exames dão 'normais', mas continuo com sintomas e ninguém investiga a causa" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Meus exames dão "normais", mas continuo com sintomas e ninguém investiga a causa</span>
+              </button>
+              <button class="option-card" data-group="5" data-value="Sinto que me tratam com pressa, sem ouvir minhas necessidades" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Sinto que me tratam com pressa, sem ouvir minhas necessidades</span>
+              </button>
+              <button class="option-card" data-group="5" data-value="Quero prevenir problemas e me sentir bem, mas não sei por onde começar" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">Quero prevenir problemas e me sentir bem, mas não sei por onde começar</span>
+              </button>
+              <button class="option-card" data-group="5" data-value="A menopausa está mudando meu corpo e não encontro suporte que entenda isso" data-multi="true">
+                <span class="option-check square"></span>
+                <span class="option-label">A menopausa está mudando meu corpo e não encontro suporte que entenda isso</span>
+              </button>
+            </div>
+            <p class="error-msg" id="err-5">Por favor, selecione ao menos uma opção.</p>
+          </div>
+
+          <!-- ═══ STEP 7: Próximo passo (radio) ═══ -->
+          <div class="step" id="step-6">
+            <div class="step-question">
+              <h2>Qual seria o próximo passo ideal para você?</h2>
+              <p>Escolha a opção que mais faz sentido agora.</p>
+            </div>
+            <div class="options-list" id="opts-6">
+              <button class="option-card" data-group="6" data-value="Iniciar um programa completo de acompanhamento para emagrecer com saúde">
+                <span class="option-label">Iniciar um programa completo de acompanhamento para emagrecer com saúde</span>
+              </button>
+              <button class="option-card" data-group="6" data-value="Receber orientação sobre como lidar com a menopausa e seus sintomas">
+                <span class="option-label">Receber orientação sobre como lidar com a menopausa e seus sintomas</span>
+              </button>
+              <button class="option-card" data-group="6" data-value="Agendar uma consulta individual para revisar exames e sintomas">
+                <span class="option-label">Agendar uma consulta individual para revisar exames e sintomas</span>
+              </button>
+              <button class="option-card" data-group="6" data-value="Realizar exames avançados antes de decidir o melhor caminho">
+                <span class="option-label">Realizar exames avançados antes de decidir o melhor caminho</span>
+              </button>
+              <button class="option-card" data-group="6" data-value="Preciso de ajuda para entender qual opção é mais adequada para mim">
+                <span class="option-label">Preciso de ajuda para entender qual opção é mais adequada para mim</span>
+              </button>
+            </div>
+            <!-- honeypot -->
+            <input type="text" id="website" style="display:none" aria-hidden="true" tabindex="-1" autocomplete="off">
+            <p class="error-msg" id="err-6">Por favor, selecione uma opção antes de continuar.</p>
+          </div>
+
+          <!-- ═══ STEP 8: Dados de contato ═══ -->
+          <div class="step" id="step-7">
+            <div class="step-question">
+              <h2>Seus dados de contato</h2>
+              <p>Para que possamos entrar em contato com você em breve.</p>
+            </div>
+            <div class="fields-group">
+              <div class="field-wrap">
+                <label for="f-nome">Nome completo <span aria-hidden="true" style="color:#a33">*</span></label>
+                <input type="text" id="f-nome" placeholder="Seu nome completo" autocomplete="name" />
+              </div>
+              <div class="field-wrap">
+                <label for="f-email">E-mail <span aria-hidden="true" style="color:#a33">*</span></label>
+                <input type="email" id="f-email" placeholder="seu@email.com" autocomplete="email" />
+              </div>
+              <div class="field-wrap">
+                <label for="f-tel">Telefone / WhatsApp <span aria-hidden="true" style="color:#a33">*</span></label>
+                <input type="tel" id="f-tel" placeholder="(00) 00000-0000" autocomplete="tel" />
+              </div>
+              <div class="field-wrap">
+                <label for="f-cidade">Cidade / Estado <span class="p-small" style="color:var(--accent)">(opcional)</span></label>
+                <input type="text" id="f-cidade" placeholder="Ex.: São Paulo / SP" autocomplete="address-level2" />
+              </div>
+            </div>
+            <label class="consent-box">
+              <input type="checkbox" id="consent-check" />
+              <p class="p-small">Ao enviar este formulário, autorizo a Eqlive a entrar em contato comigo por WhatsApp e e-mail com o objetivo de oferecer orientações e acompanhamento em saúde. Seus dados não serão compartilhados com terceiros e serão tratados em conformidade com a Lei Geral de Proteção de Dados (LGPD).</p>
+            </label>
+            <p class="error-msg" id="err-7"></p>
+          </div>
+
+          <!-- ═══ STEP 9: Revisão ═══ -->
+          <div class="step" id="step-8">
+            <div class="step-question">
+              <h2>Revise suas respostas</h2>
+              <p>Tudo certo? Você pode editar qualquer resposta antes de enviar.</p>
+            </div>
+
+            <div class="review-section">
+              <h3>Objetivo principal</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-0">—</span>
+                <button class="review-edit" onclick="goTo(0)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Situação atual</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-1">—</span>
+                <button class="review-edit" onclick="goTo(1)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Áreas de interesse</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-2">—</span>
+                <button class="review-edit" onclick="goTo(2)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Histórico recente</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-3">—</span>
+                <button class="review-edit" onclick="goTo(3)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Impacto dos desafios</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-4">—</span>
+                <button class="review-edit" onclick="goTo(4)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Frustrações</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-5">—</span>
+                <button class="review-edit" onclick="goTo(5)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Próximo passo</h3>
+              <div class="review-item">
+                <span class="ri-value" id="rv-6">—</span>
+                <button class="review-edit" onclick="goTo(6)">Editar</button>
+              </div>
+            </div>
+            <div class="review-section">
+              <h3>Dados de contato</h3>
+              <div class="review-item">
+                <span class="ri-label">Nome</span>
+                <span class="ri-value" id="rv-nome">—</span>
+              </div>
+              <div class="review-item">
+                <span class="ri-label">E-mail</span>
+                <span class="ri-value" id="rv-email">—</span>
+              </div>
+              <div class="review-item">
+                <span class="ri-label">Telefone</span>
+                <span class="ri-value" id="rv-tel">—</span>
+              </div>
+              <div class="review-item">
+                <span class="ri-label">Cidade</span>
+                <span class="ri-value" id="rv-cidade">—</span>
+              </div>
+              <button class="review-edit" onclick="goTo(7)">Editar dados</button>
+            </div>
+          </div>
+
+          <!-- ═══ STEP 10: Confirmação ═══ -->
+          <div class="step" id="step-9">
+            <div class="confirm-wrap">
+              <div class="confirm-icon" aria-hidden="true">✦</div>
+              <h2>Recebemos suas respostas!</h2>
+              <p>Obrigada por confiar na Eqlive. Nossa equipe entrará em contato com você em breve pelo WhatsApp para dar o próximo passo juntas.</p>
+              <p class="p-small" style="opacity:0.6">Verifique também sua caixa de e-mail, incluindo a pasta de spam.</p>
+            </div>
+            <a class="link" href="/">Voltar para a página inicial</a>
+          </div>
+
+        </div><!-- /form-inner -->
+      </div><!-- /form-body -->
+
+      <!-- FOOTER NAV -->
+      <footer class="form-footer" id="formFooter">
+        <div class="form-nav">
+          <button class="btn btn-ghost" id="btnBack" onclick="prevStep()" style="display:none">← Voltar</button>
+          <button class="btn btn-primary" id="btnNext" onclick="nextStep()">Continuar →</button>
+        </div>
+      </footer>
+
+    </div><!-- /#eqlive-form -->
+  </main>
+
+  <script>
+  // ── STATE ──
+  const startTime = Date.now();
+  const TOTAL_STEPS = 10;
+  const PROGRESS_STEPS = 8;
+  let current = 0;
+
+  const answers = {
+    radio: {},
+    multi: {},
+    range: 5,
+    contact: {}
+  };
+
+  // ── RANGE ──
+  const rangeDescriptions = {
+    1: "Algo pequeno que você gostaria de ajustar, sem grandes impactos no dia a dia.",
+    2: "Algo pequeno que você gostaria de ajustar, sem grandes impactos no dia a dia.",
+    3: "Algo pequeno que você gostaria de ajustar, sem grandes impactos no dia a dia.",
+    4: "Você sente o impacto, mas ainda consegue manter sua rotina com algum esforço.",
+    5: "Você sente o impacto, mas ainda consegue manter sua rotina com algum esforço.",
+    6: "Você sente o impacto, mas ainda consegue manter sua rotina com algum esforço.",
+    7: "Os desafios limitam áreas importantes da sua vida e afetam sua autoestima.",
+    8: "Os desafios limitam áreas importantes da sua vida e afetam sua autoestima.",
+    9: "Você se sente esgotada, sem saída, e isso está presente em quase tudo.",
+    10: "Você se sente esgotada, sem saída, e isso está presente em quase tudo."
+  };
+
+  function updateRange(v) {
+    answers.range = parseInt(v);
+    document.getElementById('rangeDisplay').textContent = v;
+    const pct = ((v - 1) / 9) * 100;
+    document.getElementById('impactRange').style.setProperty('--val', pct + '%');
+    document.getElementById('rangeDesc').textContent = rangeDescriptions[v];
+  }
+  updateRange(5);
+
+  // ── OPTION CARDS ──
+  document.querySelectorAll('.option-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const group = card.dataset.group;
+      const value = card.dataset.value;
+      const isMulti = card.dataset.multi === 'true';
+
+      if (isMulti) {
+        if (!answers.multi[group]) answers.multi[group] = [];
+        const max = (group === '2') ? 3 : Infinity;
+        const idx = answers.multi[group].indexOf(value);
+        if (idx > -1) {
+          answers.multi[group].splice(idx, 1);
+          card.classList.remove('selected');
+        } else {
+          if (answers.multi[group].length >= max) {
+            const firstVal = answers.multi[group].shift();
+            document.querySelector(`.option-card[data-group="${group}"][data-value="${firstVal}"]`)?.classList.remove('selected');
+          }
+          answers.multi[group].push(value);
+          card.classList.add('selected');
+        }
+      } else {
+        document.querySelectorAll(`.option-card[data-group="${group}"]`).forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        answers.radio[group] = value;
+        setTimeout(() => nextStep(), 320);
+      }
+    });
+  });
+
+  // ── NAVIGATION ──
+  function goTo(stepIndex) { showStep(stepIndex); }
+
+  function showStep(n) {
+    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+    document.getElementById('step-' + n).classList.add('active');
+    current = n;
+    updateUI();
+    window.scrollTo({ top: document.getElementById('eqlive-form').offsetTop - 20, behavior: 'smooth' });
+  }
+
+  function updateUI() {
+    const counter = document.getElementById('stepCounter');
+    const btnBack = document.getElementById('btnBack');
+    const btnNext = document.getElementById('btnNext');
+    const footer  = document.getElementById('formFooter');
+
+    footer.style.display = (current === 9) ? 'none' : '';
+
+    if (current < 8)       counter.textContent = (current + 1) + ' de 8';
+    else if (current === 8) counter.textContent = 'Revisão';
+    else                    counter.textContent = '';
+
+    btnBack.style.display = (current > 0 && current < 9) ? '' : 'none';
+
+    if (current === 8)      btnNext.textContent = 'Enviar →';
+    else if (current === 7) btnNext.textContent = 'Revisar →';
+    else                    btnNext.textContent = 'Continuar →';
+
+    const segs = document.querySelectorAll('.progress-seg');
+    segs.forEach((seg, i) => {
+      seg.classList.remove('done', 'active');
+      if (i < Math.min(current, 8))       seg.classList.add('done');
+      else if (i === current && current < 8) seg.classList.add('active');
+    });
+  }
+
+  function validate() {
+    document.querySelectorAll('.error-msg').forEach(e => e.classList.remove('show'));
+    if (current === 0 && !answers.radio['0'])                                { document.getElementById('err-0').classList.add('show'); return false; }
+    if (current === 1 && !answers.radio['1'])                                { document.getElementById('err-1').classList.add('show'); return false; }
+    if (current === 2 && (!answers.multi['2'] || !answers.multi['2'].length)){ document.getElementById('err-2').classList.add('show'); return false; }
+    if (current === 3 && !answers.radio['3'])                                { document.getElementById('err-3').classList.add('show'); return false; }
+    if (current === 5 && (!answers.multi['5'] || !answers.multi['5'].length)){ document.getElementById('err-5').classList.add('show'); return false; }
+    if (current === 6 && !answers.radio['6'])                                { document.getElementById('err-6').classList.add('show'); return false; }
+    if (current === 7) {
+      const nome    = document.getElementById('f-nome').value.trim();
+      const email   = document.getElementById('f-email').value.trim();
+      const tel     = document.getElementById('f-tel').value.trim();
+      const consent = document.getElementById('consent-check').checked;
+      const err     = document.getElementById('err-7');
+      if (!nome || !email || !tel) { err.textContent = 'Por favor, preencha todos os campos obrigatórios.'; err.classList.add('show'); return false; }
+      if (!consent)                { err.textContent = 'É necessário aceitar os termos para continuar.';    err.classList.add('show'); return false; }
+      answers.contact = { nome, email, tel, cidade: document.getElementById('f-cidade').value.trim() };
+    }
+    return true;
+  }
+
+  function nextStep() {
+    if (!validate()) return;
+    if (current === 7) { populateReview(); showStep(8); return; }
+    if (current === 8) { submitForm(); return; }
+    if (current < TOTAL_STEPS - 1) showStep(current + 1);
+  }
+
+  function prevStep() {
+    if (current > 0) showStep(current - 1);
+  }
+
+  function populateReview() {
+    document.getElementById('rv-0').textContent    = answers.radio['0']              || '—';
+    document.getElementById('rv-1').textContent    = answers.radio['1']              || '—';
+    document.getElementById('rv-2').textContent    = (answers.multi['2'] || []).join(' · ') || '—';
+    document.getElementById('rv-3').textContent    = answers.radio['3']              || '—';
+    document.getElementById('rv-4').textContent    = answers.range + '/10';
+    document.getElementById('rv-5').textContent    = (answers.multi['5'] || []).join(' · ') || '—';
+    document.getElementById('rv-6').textContent    = answers.radio['6']              || '—';
+    document.getElementById('rv-nome').textContent   = answers.contact.nome   || '—';
+    document.getElementById('rv-email').textContent  = answers.contact.email  || '—';
+    document.getElementById('rv-tel').textContent    = answers.contact.tel    || '—';
+    document.getElementById('rv-cidade').textContent = answers.contact.cidade || '—';
+  }
+
+  // ── SUBMIT ──
+  function submitForm() {
+    const btnNext = document.getElementById('btnNext');
+    btnNext.disabled = true;
+    btnNext.textContent = 'Enviando…';
+
+    const payload = {
+      nome:        answers.contact.nome,
+      email:       answers.contact.email,
+      telefone:    answers.contact.tel,
+      cidade:      answers.contact.cidade || '',
+      objetivo:    answers.radio['0']     || '',
+      situacao:    answers.radio['1']     || '',
+      areas:       (answers.multi['2']    || []).join(', '),
+      historico:   answers.radio['3']     || '',
+      impacto:     String(answers.range),
+      frustracoes: (answers.multi['5']    || []).join(', '),
+      proximo:     answers.radio['6']     || '',
+      website:     document.getElementById('website').value,
+      tempo:       Date.now() - startTime
+    };
+
+    fetch('/send.php', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Form-Token': 'eqlive_2026_token'
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(res => res.json())
+    .then(data => {
+      if (data.success) {
+        showStep(9);
+      } else {
+        btnNext.disabled = false;
+        btnNext.textContent = 'Enviar →';
+        alert('Erro ao enviar.');
+      }
+    })
+    .catch(() => {
+      btnNext.disabled = false;
+      btnNext.textContent = 'Enviar →';
+      alert('Erro de conexão.');
+    });
+  }
+
+  // ── INIT ──
+  updateUI();
+  </script>
+
+</body>
+</html>
