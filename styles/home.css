@@ -294,6 +294,7 @@
 
   .mini-cta-section p {
     text-align: left;
+    max-width: 600px;
   }
 }
 

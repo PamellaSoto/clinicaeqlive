@@ -1,22 +1,7 @@
 <?php
-/**
- * Eqlive — Envio de questionário via CallMeBot
- *
- * CONFIGURAÇÃO:
- *   1. Ative a CallMeBot no seu WhatsApp:
- *      - Adicione o contato +34 644 44 49 16 (CallMeBot) na agenda
- *      - Envie a mensagem: "I allow callmebot to send me messages"
- *      - Você receberá sua API key em segundos
- *
- *   2. Preencha as constantes abaixo com seus dados.
- *
- *   3. Faça upload de send.php e eqlive-form.html na mesma pasta do WordPress
- *      (ou em qualquer diretório público do servidor).
- */
-
 // ── CONFIGURAÇÕES ──────────────────────────────────────────────
-define('WA_PHONE',   '5513991685115');   // Seu número: DDI + DDD + número, sem espaços ou +
-define('WA_API_KEY', '1209947');     // API key recebida da CallMeBot
+define('WA_PHONE',   '5521967815767');   // Seu número: DDI + DDD + número, sem espaços ou +
+define('WA_API_KEY', '1083991');     // API key recebida da CallMeBot
 define('SECRET_TOKEN', '');              // Opcional: token para bloquear chamadas externas
 // ───────────────────────────────────────────────────────────────
 

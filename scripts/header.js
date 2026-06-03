@@ -25,27 +25,27 @@ const HEADER_CONFIG = {
           {
             heading: 'Endocrinologia',
             links: [
-              { label: 'Obesidade e Emagrecimento',           href: '#' },
-              { label: 'Diabetes e Resistência à Insulina',   href: '#' },
-              { label: 'Pré-Diabetes',                        href: '#' },
-              { label: 'Saúde Metabólica',                    href: '#' },
-              { label: 'Desequilíbrio Hormonal',              href: '#' },
-              { label: 'Menopausa',                           href: '#' },
-              { label: 'Síndrome dos Ovários Policísticos (SOP)', href: '#' },
-              { label: 'Hipotireoidismo',                     href: '#' },
-              { label: 'Tireoidite de Hashimoto',             href: '#' },
+              { label: 'Obesidade e Emagrecimento',           href: '/condicoes.html#obesidade-e-emagrecimento' },
+              { label: 'Diabetes e Resistência à Insulina',   href: '/condicoes.html#diabetes-e-resistencia-a-insulina' },
+              { label: 'Pré-Diabetes',                        href: '/condicoes.html#pre-diabetes' },
+              { label: 'Saúde Metabólica',                    href: '/condicoes.html#saude-metabolica' },
+              { label: 'Desequilíbrio Hormonal',              href: '/condicoes.html#desequilibrio-hormonal' },
+              { label: 'Menopausa',                           href: '/condicoes.html#menopausa' },
+              { label: 'Síndrome dos Ovários Policísticos (SOP)', href: '/condicoes.html#sindrome-dos-ovarios-policisticos' },
+              { label: 'Hipotireoidismo',                     href: '/condicoes.html#hipotireoidismo' },
+              { label: 'Tireoidite de Hashimoto',             href: '/condicoes.html#tireoidite-de-hashimoto' },
             ],
           },
           {
             heading: 'Nutrição',
             links: [
-              { label: 'Saúde Intestinal',      href: '#' },
-              { label: 'Desintoxicação',         href: '#' },
-              { label: 'Doenças Autoimunes',     href: '#' },
-              { label: 'Longevidade Saudável',   href: '#' },
+              { label: 'Saúde Intestinal',      href: '/condicoes.html#saude-intestinal' },
+              { label: 'Desintoxicação',         href: '/condicoes.html#desintoxicacao' },
+              { label: 'Doenças Autoimunes',     href: '/condicoes.html#doencas-autoimunes' },
+              { label: 'Longevidade Saudável',   href: '/condicoes.html#longevidade-saudavel' },
             ],
-            cta: { label: 'Questionário de Saúde', href: '#' },
-            footer: { label: 'Ver todas as condições', href: '#' },
+            cta: { label: 'Questionário de Saúde', href: '/formulario.html' },
+            footer: { label: 'Ver todas as condições', href: '/condicoes.html' },
           },
         ],
       },
@@ -58,9 +58,9 @@ const HEADER_CONFIG = {
           {
             heading: 'Modalidades',
             links: [
-              { label: 'Consulta Presencial', href: '#' },
-              { label: 'Teleconsulta',        href: '#' },
-              { label: 'Eqlive Essence',      href: '/eqlive-essence.html' },
+              { label: 'Eqlive Essence', href: '/eqlive-essence.html' },
+              { label: 'Endocrinologia',        href: '/endocrinologia.html' },
+              { label: 'Nutrição',      href: '/nutricao.html' },
             ],
           },
         ],
@@ -68,19 +68,7 @@ const HEADER_CONFIG = {
     },
     {
       label: 'Sobre',
-      href: '#',
-      dropdown: {
-        columns: [
-          {
-            heading: 'A Clínica',
-            links: [
-              { label: 'Nossa história',  href: '/sobre.html#historia' },
-              { label: 'Nossa equipe',    href: '/sobre.html#equipe' },
-              { label: 'Localização',     href: '/sobre.html#localizacao' },
-            ],
-          },
-        ],
-      },
+      href: '/sobre.html'
     },
     {
       label: 'Para quem é a Eqlive',
@@ -92,7 +80,7 @@ const HEADER_CONFIG = {
     },
     {
       label: 'FAQ',
-      href: '/faq.html',
+      href: '/perguntas-frequentes.html',
     },
   ],
 };

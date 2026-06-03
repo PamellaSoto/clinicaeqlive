@@ -1,0 +1,253 @@
+@import url(./global.css);
+@import url(./styles.css);
+
+/* ── HERO ── */
+.condicoes-hero {
+  align-items: center;
+}
+
+.condicoes-hero .section-header {
+  gap: var(--gap-md);
+}
+
+.condicoes-hero .section-header .auxiliar {
+  color: var(--color-green-dark);
+  opacity: 0.7;
+}
+
+.condicoes-hero .hero-actions {
+  gap: var(--gap-md);
+}
+.condicoes-hero--img {
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+@media (min-width: 768px) {
+  .condicoes-hero .heading-xl {
+    text-align: left;
+  }
+  
+}
+/* ── POR QUE FICAM SEM RESPOSTA ── */
+.why-section {
+  align-items: center;
+  background-color: var(--color-white);
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+.why-list li {
+  font-size: 0.97rem;
+  line-height: 1.7;
+  padding-left: var(--gap-lg);
+  position: relative;
+}
+
+.why-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--color-green-soft);
+  font-family: var(--heading);
+}
+
+/* ── ÍNDICE DE CONDIÇÕES ── */
+.condicoes-index {
+  gap: var(--gap-xl);
+  align-items: center;
+  background-color: var(--color-gray-light);
+}
+
+.condicoes-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+}
+@media (min-width: 769px) {
+  .condicoes-nav {
+    border-left: 2px solid var(--color-green-light);
+    padding-left: var(--gap-lg);
+  }
+}
+.condicoes-nav > .auxiliar {
+  color: var(--color-green-dark);
+  opacity: 0.6;
+  padding-bottom: var(--gap-xs);
+  border-bottom: 1px solid var(--color-green-light);
+}
+
+.condicoes-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.condicoes-nav ul li a {
+  font-family: var(--body);
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-dark);
+  padding: 6px 0 0;
+  display: inline-block;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.condicoes-nav ul li a:hover {
+  color: var(--color-green-dark);
+  border-bottom-color: var(--color-green-soft);
+  opacity: 1;
+}
+
+/* ── SEÇÃO DE CONDIÇÃO ── */
+.condicao-section {
+  align-items: center;
+  background-color: var(--color-white);
+  scroll-margin-top: 88px; /* compensa o header fixo */
+}
+
+/* Alterna fundo entre condições para respirar */
+.condicao-section:nth-child(even) {
+  background-color: var(--color-gray-light);
+}
+
+/* Inverte ordem no mobile para imagem sempre abaixo */
+.two-cols--reversed .condicao-img {
+  order: 1;
+}
+.two-cols--reversed .condicao-content {
+  order: 2;
+}
+
+@media (min-width: 769px) {
+  /* No desktop volta ao DOM — imagem à esquerda pelo HTML */
+  .two-cols--reversed .condicao-img {
+    order: unset;
+  }
+  .two-cols--reversed .condicao-content {
+    order: unset;
+  }
+}
+
+/* ── CONTEÚDO DA CONDIÇÃO ── */
+.condicao-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+.condicao-content h2 {
+  text-align: left;
+}
+
+.condicao-content p {
+  text-align: left;
+}
+
+.condicao-num {
+  color: var(--color-green-dark);
+  opacity: 0.5;
+}
+
+.condicao-lead {
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+  color: var(--text-dark) !important;
+  font-family: var(--heading) !important;
+  font-style: italic;
+  line-height: 1.5 !important;
+}
+
+.condicao-indicado {
+  background-color: var(--color-green-pale);
+  border-radius: 12px;
+  padding: var(--gap-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+}
+
+.condicao-indicado h3 {
+  font-family: var(--body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-green-dark);
+  text-align: left;
+}
+
+.condicao-indicado ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-xs);
+}
+
+.condicao-indicado ul li {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  padding-left: var(--gap-md);
+  position: relative;
+  color: var(--text-dark);
+}
+
+.condicao-indicado ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-green-soft);
+  font-size: 0.8rem;
+}
+
+.condicao-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+  align-items: flex-start;
+  margin-top: var(--gap-xs);
+}
+
+@media (min-width: 481px) {
+  .condicao-actions {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* ── PLACEHOLDER DE IMAGEM ── */
+.img-placeholder {
+  background-color: var(--color-gray-mid);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  width: 100%;
+}
+
+.img-placeholder span {
+  font-family: var(--body);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: var(--gap-md);
+}
+
+@media (min-width: 769px) {
+  .img-placeholder {
+    min-height: 440px;
+  }
+}
